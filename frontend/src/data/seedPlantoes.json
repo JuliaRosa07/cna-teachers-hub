@@ -1,0 +1,21 @@
+{
+  "versao": 2,
+  "plantoes": [
+    { "id": "p1", "professorRef": "julia", "professorNome": "Teacher Júlia", "diaSemana": 1, "horaInicio": "18:00", "horaFim": "20:00" },
+    { "id": "p2", "professorRef": "julia", "professorNome": "Teacher Júlia", "diaSemana": 3, "horaInicio": "18:00", "horaFim": "20:00" },
+    { "id": "p3", "professorRef": "bianca", "professorNome": "Teacher Bianca", "diaSemana": 2, "horaInicio": "17:00", "horaFim": "20:00" },
+    { "id": "p4", "professorRef": "kevin", "professorNome": "Teacher Kevin", "diaSemana": 4, "horaInicio": "18:00", "horaFim": "21:00" }
+  ],
+  "agendamentos": [
+    { "id": "a1", "plantaoId": "p1", "alunoNome": "Matheus Feitosa", "turma": "Master 2 - 0167", "horaInicio": "18:00", "duracaoMinutos": 30, "observacao": "Dúvida em Present Perfect e Past Simple", "status": "CONFIRMADO" },
+    { "id": "a2", "plantaoId": "p1", "alunoNome": "Larissa Nogueira", "turma": "Teens 3 - 0214", "horaInicio": "18:30", "duracaoMinutos": 60, "observacao": "Revisão de listening da unidade 5", "status": "PENDENTE" },
+    { "id": "a3", "plantaoId": "p1", "alunoNome": "Gustavo Albuquerque", "turma": "Master 2 - 0167", "horaInicio": "19:30", "duracaoMinutos": 30, "observacao": "Vocabulário da unidade 4", "status": "CANCELADO" },
+    { "id": "a4", "plantaoId": "p2", "alunoNome": "Beatriz Camargo", "turma": "Advanced 1 - 0089", "horaInicio": "18:00", "duracaoMinutos": 60, "observacao": "Preparação para a prova oral", "status": "CONFIRMADO" },
+    { "id": "a5", "plantaoId": "p2", "alunoNome": "Rafael Duarte", "turma": "Teens 2 - 0231", "horaInicio": "19:00", "duracaoMinutos": 30, "observacao": "Dúvida em phrasal verbs", "status": "PENDENTE" },
+    { "id": "a6", "plantaoId": "p3", "alunoNome": "Isabela Menezes", "turma": "Master 3 - 0142", "horaInicio": "17:00", "duracaoMinutos": 60, "observacao": "Speaking test", "status": "CANCELADO" },
+    { "id": "a7", "plantaoId": "p3", "alunoNome": "Pedro Henrique Vasconcelos", "turma": "Teens 3 - 0214", "horaInicio": "18:00", "duracaoMinutos": 30, "observacao": "Correção de redação", "status": "CONFIRMADO" },
+    { "id": "a8", "plantaoId": "p3", "alunoNome": "Ana Clara Rezende", "turma": "Kids 4 - 0305", "horaInicio": "18:30", "duracaoMinutos": 60, "observacao": "Condicionais (zero e first conditional)", "status": "PENDENTE" },
+    { "id": "a9", "plantaoId": "p4", "alunoNome": "Lucas Tavares", "turma": "Advanced 2 - 0076", "horaInicio": "18:00", "duracaoMinutos": 60, "observacao": "Reported speech", "status": "CONFIRMADO" },
+    { "id": "a10", "plantaoId": "p4", "alunoNome": "Mariana Siqueira", "turma": "Master 1 - 0198", "horaInicio": "20:00", "duracaoMinutos": 60, "observacao": "Revisão geral para o exame", "status": "PENDENTE" }
+  ]
+}
